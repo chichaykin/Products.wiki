@@ -1,0 +1,11 @@
+# Welcome to the Products wiki!
+
+Application shows list of products loaded from amazon
+
+It uses
++ Glide for image downloading and resizing
++ RxJava2
++ Retrofit
++ Dagger
+
+[[https://yadi.sk/i/jLXSwBCi3PhrnK]]
